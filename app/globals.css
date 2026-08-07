@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF8F5;
+  color: #12141D;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism custom classes */
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.04), 0 0 15px 0 rgba(255, 92, 56, 0.03);
+}
+
+.glass-card-dark {
+  background: rgba(18, 20, 29, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pastel-bg {
+  background: radial-gradient(circle at 10% 20%, rgba(255, 236, 231, 0.7) 0%, rgba(250, 248, 245, 0) 50%),
+              radial-gradient(circle at 90% 80%, rgba(235, 251, 238, 0.6) 0%, rgba(250, 248, 245, 0) 50%),
+              radial-gradient(circle at 50% 50%, rgba(237, 245, 255, 0.6) 0%, rgba(250, 248, 245, 0) 50%);
+}
+
+.coral-gradient {
+  background: linear-gradient(135deg, #FF5C38 0%, #FF876B 100%);
+}
+
+.coral-text-gradient {
+  background: linear-gradient(135deg, #FF5C38 0%, #E6411F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 92, 56, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 92, 56, 0.4);
+}
+
+/* Pulse pulse animation */
+@keyframes wavePulse {
+  0%, 100% { height: 8px; }
+  50% { height: 28px; }
+}
+
+.animate-wave-1 { animation: wavePulse 1.2s infinite ease-in-out 0.1s; }
+.animate-wave-2 { animation: wavePulse 1.2s infinite ease-in-out 0.3s; }
+.animate-wave-3 { animation: wavePulse 1.2s infinite ease-in-out 0.2s; }
+.animate-wave-4 { animation: wavePulse 1.2s infinite ease-in-out 0.4s; }
